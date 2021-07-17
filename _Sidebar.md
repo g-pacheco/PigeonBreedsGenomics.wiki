@@ -9,6 +9,9 @@
 * [**6. Read Processing & Mapping**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/6.-Read-Processing-&-Mapping)
 * [**7. Running Stats & Filtering of Bad Samples**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/7.-Running-Stats-&-Filtering-of-Bad-Samples)
 * [**9. Filtering of Possible Paralogs**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/9.-Filtering-of-Possible-Paralogs)
+* [**10. Merging of Duplicate Cases**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/10.-Merging-of-Duplicate-Cases)
+
+
 
 
 
