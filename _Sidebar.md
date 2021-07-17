@@ -5,5 +5,8 @@
 * [**2. Sequencing Quality Check**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/2.-Sequencing-Quality-Check)
 * [**3. Demultiplexing**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/3.-Demultiplexing)
 * [**4. Filtering For Chimeric Reads**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/4.-Filtering-For-Chimeric-Reads)
+* [**8. Running Stats & Filtering of Bad Samples**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/7.-Running-Stats-&-Filtering-of-Bad-Samples)
+
+
 
 
