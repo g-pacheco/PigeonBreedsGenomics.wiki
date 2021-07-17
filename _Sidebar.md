@@ -11,6 +11,7 @@
 * [**9. Filtering of Possible Paralogs**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/9.-Filtering-of-Possible-Paralogs)
 * [**10. Merging of Duplicate Cases**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/10.-Merging-of-Duplicate-Cases)
 * [**11. Investigation of Filtering of Possible Paralogs**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/11.-Investigation-of-Filtering-of-Possible-Paralogs)
+* [**12. Phylogenetic Reconstruction**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/12.-Phylogenetic-Reconstruction)
 
 
 
