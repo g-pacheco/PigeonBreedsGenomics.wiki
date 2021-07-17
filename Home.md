@@ -18,6 +18,7 @@
 * [**7. Running Stats & Filtering of Bad Samples**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/7.-Running-Stats-&-Filtering-of-Bad-Samples)
 * [**9. Filtering of Possible Paralogs**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/9.-Filtering-of-Possible-Paralogs)
 * [**10. Merging of Duplicate Cases**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/10.-Merging-of-Duplicate-Cases)
+* [**11. Investigation of Filtering of Possible Paralogs**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/11.-Investigation-of-Filtering-of-Possible-Paralogs)
 
 ###### NOTE: The codes presented here were tailored to be used on our server, thus some level of adaptation is required to run these codes elsewhere.
 #
