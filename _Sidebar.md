@@ -18,6 +18,9 @@
 * [**13. Phylogenetic Reconstruction**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/13.-Phylogenetic-Reconstruction)
 * [**16. Inference of Population Splits**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/16.-Inference-of-Population-Splits)
 * [**17. Measuring of Linkage Disequilibrium**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/17.-Measuring-of-Linkage-Disequilibrium)
+* [**18. GWAS**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/18.-GWAS)
+
+
 
 
 
