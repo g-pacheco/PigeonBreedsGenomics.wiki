@@ -24,6 +24,7 @@
   * [**12.2. Dataset II**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/12.-Creation-of-Specific-Datasets#122-dataset-ii)
   * [**12.3. Dataset III**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/12.-Creation-of-Specific-Datasets#123-dataset-iii)
 * [**13. Phylogenetic Reconstruction**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/13.-Phylogenetic-Reconstruction)
+* [**16. Inference of Population Splits**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/16.-Inference-of-Population-Splits)
 
 ###### NOTE: The codes presented here were tailored to be used on our server, thus some level of adaptation is required to run these codes elsewhere.
 #
