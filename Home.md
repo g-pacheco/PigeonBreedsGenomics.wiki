@@ -19,7 +19,8 @@
 * [**9. Filtering of Possible Paralogs**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/9.-Filtering-of-Possible-Paralogs)
 * [**10. Merging of Duplicate Cases**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/10.-Merging-of-Duplicate-Cases)
 * [**11. Investigation of Filtering of Possible Paralogs**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/11.-Investigation-of-Filtering-of-Possible-Paralogs)
-* [**12. Phylogenetic Reconstruction**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/12.-Phylogenetic-Reconstruction)
+  * [**12.1. Dataset I**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/12.-Creation-of-Specific-Datasets#121-dataset-i)
+* [**13. Phylogenetic Reconstruction**](https://github.com/layka-pacheco/PigeonBreedsGenomics/wiki/13.-Phylogenetic-Reconstruction)
 
 ###### NOTE: The codes presented here were tailored to be used on our server, thus some level of adaptation is required to run these codes elsewhere.
 #
