@@ -4,6 +4,7 @@
 * [**1. Data Access**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/1.-Data-Access)
 * [**2. Sequencing Quality Check**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/2.-Sequencing-Quality-Check)
 * [**3. Demultiplexing**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/3.-Demultiplexing)
+* [**4. Creation of Mapping Target Files**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/4.-Creation-of-Mapping-Target-Files)
 * [**4. Filtering For Chimeric Reads**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/4.-Filtering-For-Chimeric-Reads)
 * [**5. GBS Sexing**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/5.-GBS-Sexing)
 * [**6. Read Processing & Mapping**](https://github.com/pacheco-george/PigeonBreedsGenomics/wiki/6.-Read-Processing-&-Mapping)
