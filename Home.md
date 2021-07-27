@@ -8,7 +8,7 @@
 
 - Please navigate through the individual pages for detailed information on specific analyses.
 - All scripts and downstream files are readily available from this repository.
-- Be aware that the codes presented here were tailored to be used on our server, thus some level of adaptation is required to run these codes elsewhere.
+- Be aware that the codes presented here were tailored to be used on our server, thus some level of adaptation is required when running these codes elsewhere.
 #
 
 * [**1. Data Access**](https://github.com/g-pacheco/PigeonBreedsGenomics/wiki/1.-Data-Access)
