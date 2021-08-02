@@ -17,6 +17,7 @@
   * [**12.2. Dataset II**](https://github.com/g-pacheco/PigeonBreedsGenomics/wiki/12.-Creation-of-Specific-Datasets#122-dataset-ii)
   * [**12.3. Dataset III**](https://github.com/g-pacheco/PigeonBreedsGenomics/wiki/12.-Creation-of-Specific-Datasets#123-dataset-iii)
 * [**13. Heterozygosity Calculation**](https://github.com/g-pacheco/PigeonBreedsGenomics/wiki/13.-Heterozygosity-Calculation)
+* [**14. Population Genetics Statistics**](https://github.com/g-pacheco/PigeonBreedsGenomics/wiki/14.-Population-Genetics-Statistics)
 * [**14. Phylogenetic Reconstruction**](https://github.com/g-pacheco/PigeonBreedsGenomics/wiki/14.-Phylogenetic-Reconstruction)
 * [**15. Multidimensional Scaling**](https://github.com/g-pacheco/PigeonBreedsGenomics/wiki/15.-Multidimensional-Scaling)
 * [**16. Estimation of Individual Ancestries**](https://github.com/g-pacheco/PigeonBreedsGenomics/wiki/16.-Estimation-of-Individual-Ancestries)
