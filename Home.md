@@ -1,6 +1,6 @@
 # _Pigeon Breeds Genomics_ | Pipeline
 
-#### **Filipe G. Vieira** [![Foo](https://github.com/layka-pacheco/PigeonBreedsGenomics/blob/main/PBG--Pipeline/PBG--GitHubAuxiliaryFiles/ORCIDGreenRoundIcon.png)](https://orcid.org/0000-0002-8464-7770) **George Pacheco** [![Foo](https://github.com/layka-pacheco/PigeonBreedsGenomics/blob/main/PBG--Pipeline/PBG--GitHubAuxiliaryFiles/ORCIDGreenRoundIcon.png)](https://orcid.org/0000-0002-9367-6813)
+#### **Filipe G. Vieira** [![Foo](https://github.com/g-pacheco/PigeonBreedsGenomics/blob/main/PBG--Pipeline/PBG--GitHubAuxiliaryFiles/ORCIDGreenRoundIcon.png)](https://orcid.org/0000-0002-8464-7770) **George Pacheco** [![Foo](https://github.com/g-pacheco/PigeonBreedsGenomics/blob/main/PBG--Pipeline/PBG--GitHubAuxiliaryFiles/ORCIDGreenRoundIcon.png)](https://orcid.org/0000-0002-9367-6813)
 
 > Documentation outlining the pipeline's workflow.  
 > Please, contact **George Pacheco** (ganpa@aqua.dtu.dk) should any questions arise.
